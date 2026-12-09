@@ -1,0 +1,29 @@
+LED
+
+Light signal transmitter
+
+1
+
+
+LDR sensor
+
+Light signal receiver
+
+1
+
+
+10kΩ resistor
+
+LDR voltage divider
+
+1
+
+
+220Ω resistor
+
+LED current limiting
+
+1
+
+
+Breadboard and jumper wires
